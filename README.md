@@ -24,5 +24,5 @@ This is the codebase for my personal website, a lightweight, fully responsive si
 
 ## Author
 
-- [Ashade Samson](https://ashadesamson.me)
+- [Ashade Samson](https://ashadesamson.co.uk)
 
